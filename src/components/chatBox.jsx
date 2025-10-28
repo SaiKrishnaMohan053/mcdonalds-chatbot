@@ -18,7 +18,7 @@ import { PayPalScriptProvider, PayPalButtons } from '@paypal/react-paypal-js';
 
 export default function ChatBox() {
   const paypalOptions = {
-    "client-id": "ASE2GoCTW7gbBG_sUPHvlxGQt17If4-MIz_pKyppehZar55cekz5msCApjYvGFwlcrNeCPOiUBK5uthk",
+    "client-id": process.env.NEXT_PUBLIC_PAYPAL_CLIENT_ID,
     currency: "USD",
   };
 
